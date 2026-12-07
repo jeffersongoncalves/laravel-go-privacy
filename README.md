@@ -2,6 +2,10 @@
 
 # Laravel Go Privacy
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-privacy?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-privacy/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-privacy/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-privacy/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-privacy?style=flat-square)](LICENSE.md)
+
 Privacy engine (LGPD / GDPR) for [Laravel for Go](https://go.laravel.com). Declare which columns of your tables hold personal data, then get:
 
 - an inventory of the personal data;
